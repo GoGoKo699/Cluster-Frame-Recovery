@@ -1,0 +1,16 @@
+# A quartic threshold for local cluster-state repair
+
+> On an open N-site cluster chain with uniform next-nearest ZZ rotations of small angle θ, optimal fidelity F after arbitrary one-site unitaries satisfies −log F ∼ 4Nθ⁴ as N grows and θ vanishes.
+
+The target is the same labeled pure chain, with no measurement or sacrificed sites. Here θ is the angle in exp(iθ ZZ). At θ=c N^(−1/4) optimal squared fidelity tends to exp(−4c⁴). A product of inverse X rotations reaches this limit even against arbitrary site-dependent one-qubit unitaries.
+
+## Reading routes
+- [Question and scope](https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/main/README.md)
+- [Definitions, assumptions and statement](https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/main/science/README.md)
+- [Why every neighboring pair contributes](https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/main/science/bulk-fidelity.md)
+- [Worked example](https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/main/learning/tutorial.md)
+- [Thirty milestones and textbook sections](https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/main/learning/README.md)
+- [Comparisons and attribution](https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/main/references/README.md)
+- [Tests, expected output and limitations](https://github.com/GoGoKo699/Cluster-Frame-Recovery/blob/main/verification/README.md)
+
+Use the proof for quantitative claims. Keep the model restrictions with the conclusion.
